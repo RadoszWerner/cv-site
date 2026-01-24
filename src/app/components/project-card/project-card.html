@@ -1,0 +1,11 @@
+<div class="card">
+  <h3>{{ project.name }}</h3>
+  <p>{{ project.description }}</p>
+  
+  <div class="tech-stack">
+    <strong>Tech:</strong> 
+    {{ project.technologies.join(', ') }}
+  </div>
+  
+  <a [href]="project.repoUrl" target="_blank" class="btn">Kod źródłowy</a>
+</div>
